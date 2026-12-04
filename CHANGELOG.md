@@ -10,6 +10,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - **Tab Icons**: Each tab in the list shows its site's favicon, copied from the browser's tab strip.
 
+### Fixed
+- **Memory Usage in Titles**: When the browser adds a tab's memory use to its name (e.g. `Facebook - Memory usage - 496 MB`), it's removed, so the title and site label are right.
+
 ## [1.2.0] - 2026-11-24
 
 ### Changed
