@@ -215,7 +215,7 @@ AltTabs is built for zero perceptible latency:
 - [x] **v1.1.1**: Dual universal hotkeys (`Alt + Q` and `Alt + ` `), COM apartment fixes, and guaranteed fallback display.
 - [x] **v1.2.0**: Native tab strip only, separate hook thread, site grouping, scrolling, DPI scaling, and browser-only hotkeys.
 - [x] **v1.3.0**: Favicons in the list, and the browser's memory-usage text removed from tab titles.
-- [ ] **v1.4.0**: User-configurable hotkey selector in Windhawk mod settings UI.
+- [ ] **v1.4.0**: Font settings (font name, bold titles) and a user-configurable hotkey selector in Windhawk mod settings UI.
 - [ ] **v1.5.0**: Multi-window tab switching (switch across all open browser windows simultaneously).
 
 ---
@@ -269,4 +269,8 @@ It should, since the tabs are found by their UI Automation control type rather t
 
 ## Author
 
-Built by **Dipesh Sapkota** ([@Dszae](https://github.com/Dszae)), a Computer Engineering student at IOE Thapathali Campus, Kathmandu, Nepal. More projects at [dipeshsapkota7.com.np](https://www.dipeshsapkota7.com.np/).
+AltTabs is built by **Dipesh Sapkota** (Dszae), a Computer Engineering student at IOE Thapathali Campus, Kathmandu, Nepal.
+
+- Portfolio and other projects: [dipeshsapkota7.com.np](https://www.dipeshsapkota7.com.np/)
+- GitHub: [@Dszae](https://github.com/Dszae)
+- X (Twitter): [@dszae18](https://x.com/dszae18)
