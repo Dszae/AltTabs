@@ -44,7 +44,7 @@ Power users and developers frequently keep dozens of tabs open across research, 
 ### The Solution: AltTabs
 **AltTabs** runs as an isolated, native Win32 tool mod via [Windhawk](https://windhawk.net/). When you press **`Alt + Q`** or **`Alt + ` `**:
 1. A sleek, centered dark HUD immediately floats over your active browser window.
-2. It displays all open tabs of that window with their titles and the site name from the end of each title (`GitHub`, `YouTube`).
+2. It displays all open tabs of that window with their favicons, titles, and the site name from the end of each title (`GitHub`, `YouTube`).
 3. You can instantly filter the list by typing keywords or navigate with **`Tab`** / **`Arrow Keys`**.
 4. Pressing **`Enter`** brings the target tab into view immediately.
 
@@ -59,6 +59,7 @@ Power users and developers frequently keep dozens of tabs open across research, 
 - **⚡ Instant Keyboard Activation**: Summon the switcher with **`Alt + Q`** or **`Alt + ` `** (the key above Tab on US layouts). The hotkeys are only taken over while a supported browser is focused, so other apps keep them.
 - **🔍 Real-Time Filter**: Start typing to narrow down dozens of open tabs. Several words match tabs that contain all of them, in any order.
 - **🏷️ Site Labels & Grouping**: Shows the site name from the end of each tab title (`GitHub`, `Stack Overflow`, `YouTube`) and can list the tabs of each site together. Browsers don't expose tab addresses to other apps, so the label comes from the title.
+- **🖼️ Tab Icons**: Each row shows the tab's favicon, copied from the browser's own tab strip when the list opens. Nothing is downloaded. Tabs scrolled out of the tab strip and tabs of a minimized window are listed without one.
 - **🎨 Windows 11 Fluent Aesthetics**: Uses DWM dark mode, rounded corners (`DWMWCP_ROUND`), ClearType Segoe UI typography, double-buffered GDI rendering, and scales with the display's DPI.
 - **🔒 100% Offline & Private**: Zero telemetry, zero analytics, zero external network traffic. Everything executes strictly in local memory.
 - **🪶 Zero Background Impact**: Uses a non-polling event model. Consumes **0% CPU** and **< 8 MB RAM** when idle.
@@ -213,8 +214,8 @@ AltTabs is built for zero perceptible latency:
 - [x] **v1.1.0**: Standalone floating HUD with Win32 rounded corners & dark mode.
 - [x] **v1.1.1**: Dual universal hotkeys (`Alt + Q` and `Alt + ` `), COM apartment fixes, and guaranteed fallback display.
 - [x] **v1.2.0**: Native tab strip only, separate hook thread, site grouping, scrolling, DPI scaling, and browser-only hotkeys.
-- [ ] **v1.3.0**: User-configurable hotkey selector in Windhawk mod settings UI.
-- [ ] **v1.4.0**: Favicon rendering.
+- [x] **v1.3.0**: Favicons in the list, and the browser's memory-usage text removed from tab titles.
+- [ ] **v1.4.0**: User-configurable hotkey selector in Windhawk mod settings UI.
 - [ ] **v1.5.0**: Multi-window tab switching (switch across all open browser windows simultaneously).
 
 ---
