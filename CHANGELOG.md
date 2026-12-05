@@ -5,6 +5,11 @@ All notable changes to the **AltTabs** project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+- **Font Settings**: The list's font can be changed in the mod settings, and tab titles are now regular weight by default. Turn on "Bold tab titles" for the old semibold look ([windhawk-mods#8382](https://github.com/ramensoftware/windhawk-mods/issues/8382)).
+
 ## [1.3.0] - 2026-12-04
 
 ### Added
