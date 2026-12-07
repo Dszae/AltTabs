@@ -2,7 +2,7 @@
 // @id              alttabs
 // @name            AltTabs - Browser Tab Switcher HUD
 // @description     Press Alt+Q in Chrome, Edge or Brave to search the open tabs of the window and switch to one with the keyboard
-// @version         1.4.0
+// @version         1.5.0
 // @author          Dszae
 // @github          https://github.com/Dszae
 // @homepage        https://github.com/Dszae/AltTabs

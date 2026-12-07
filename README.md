@@ -217,8 +217,9 @@ AltTabs is built for zero perceptible latency:
 - [x] **v1.1.1**: Dual universal hotkeys (`Alt + Q` and `Alt + ` `), COM apartment fixes, and guaranteed fallback display.
 - [x] **v1.2.0**: Native tab strip only, separate hook thread, site grouping, scrolling, DPI scaling, and browser-only hotkeys.
 - [x] **v1.3.0**: Favicons in the list, and the browser's memory-usage text removed from tab titles.
-- [ ] **v1.4.0**: Font settings (font name, bold titles), hotkey settings (Alt or Ctrl, custom keys), and an option to switch on release.
-- [ ] **v1.5.0**: Multi-window tab switching (switch across all open browser windows simultaneously).
+- [x] **v1.4.0**: Font settings (font name, bold titles).
+- [x] **v1.5.0**: Hotkey settings (Alt or Ctrl, custom keys) and an option to switch on release.
+- [ ] **v1.6.0**: Multi-window tab switching (switch across all open browser windows simultaneously).
 
 ---
 

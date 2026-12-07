@@ -5,12 +5,19 @@ All notable changes to the **AltTabs** project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [1.5.0] - 2026-12-07
+
+### Added
+- **Hotkey Settings**: The hotkey's modifier can be Ctrl instead of Alt, and the keys used with it can be changed ([windhawk-mods#8440](https://github.com/ramensoftware/windhawk-mods/issues/8440)).
+- **Switch on Release**: An option to switch to the selected tab as soon as the modifier is released, like Alt+Tab. Off by default, since typing to filter doesn't work with it on ([windhawk-mods#8439](https://github.com/ramensoftware/windhawk-mods/issues/8439)).
+
+### Fixed
+- **Browser Menu Focus**: Releasing Alt after opening the list no longer highlights the browser's menu button.
+
+## [1.4.0] - 2026-12-06
 
 ### Added
 - **Font Settings**: The list's font can be changed in the mod settings, and tab titles are now regular weight by default. Turn on "Bold tab titles" for the old semibold look ([windhawk-mods#8382](https://github.com/ramensoftware/windhawk-mods/issues/8382)).
-- **Hotkey Settings**: The hotkey's modifier can be Ctrl instead of Alt, and the keys used with it can be changed ([windhawk-mods#8440](https://github.com/ramensoftware/windhawk-mods/issues/8440)).
-- **Switch on Release**: An option to switch to the selected tab as soon as the modifier is released, like Alt+Tab. Off by default, since typing to filter doesn't work with it on ([windhawk-mods#8439](https://github.com/ramensoftware/windhawk-mods/issues/8439)).
 
 ## [1.3.0] - 2026-12-04
 
