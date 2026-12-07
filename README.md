@@ -124,6 +124,8 @@ All controls are active whenever the AltTabs HUD is open:
 | **Left Click** / **Mouse Wheel** | **Mouse Selection** | Click a row to switch to that tab, scroll the wheel to scroll the list. |
 | **`Esc`** | **Dismiss** | Closes the HUD without changing the active tab. |
 
+The modifier and keys can be changed in the mod settings. With **Switch on release** turned on, letting go of the modifier switches to the selected tab, like Alt+Tab.
+
 ---
 
 ## 🌐 Browser Compatibility
@@ -215,8 +217,9 @@ AltTabs is built for zero perceptible latency:
 - [x] **v1.1.1**: Dual universal hotkeys (`Alt + Q` and `Alt + ` `), COM apartment fixes, and guaranteed fallback display.
 - [x] **v1.2.0**: Native tab strip only, separate hook thread, site grouping, scrolling, DPI scaling, and browser-only hotkeys.
 - [x] **v1.3.0**: Favicons in the list, and the browser's memory-usage text removed from tab titles.
-- [ ] **v1.4.0**: Font settings (font name, bold titles) and a user-configurable hotkey selector in Windhawk mod settings UI.
-- [ ] **v1.5.0**: Multi-window tab switching (switch across all open browser windows simultaneously).
+- [x] **v1.4.0**: Font settings (font name, bold titles).
+- [x] **v1.5.0**: Hotkey settings (Alt or Ctrl, custom keys) and an option to switch on release.
+- [ ] **v1.6.0**: Multi-window tab switching (switch across all open browser windows simultaneously).
 
 ---
 
@@ -252,7 +255,7 @@ Windows 11's Alt-Tab switcher is controlled by <code>XamlExplorerHost.exe</code>
 
 <details>
 <summary><b>Can I change the keyboard shortcut?</b></summary>
-Yes. In <code>alttabs.wh.cpp</code>, locate <code>IsHotkey</code> and adjust the virtual key code (e.g., replace <code>'Q'</code> with your preferred key). A GUI setting for hotkey configuration is planned in an upcoming release.
+Yes. In the mod's settings in Windhawk, pick Alt or Ctrl as the modifier and list the keys to use with it, e.g. <code>Q`</code> (the default) or just <code>W</code>. Letters, digits and <code>`</code> work.
 </details>
 
 <details>
