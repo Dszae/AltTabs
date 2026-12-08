@@ -5,7 +5,19 @@ All notable changes to the **AltTabs** project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [1.5.0] - 2026-12-08
+
+Merged into the Windhawk catalog in [windhawk-mods#8445](https://github.com/ramensoftware/windhawk-mods/pull/8445).
+
+### Added
+- **Hotkey Modifier**: New "Hotkey modifier" setting to use Ctrl instead of Alt ([windhawk-mods#8440](https://github.com/ramensoftware/windhawk-mods/issues/8440)).
+- **Hotkey Keys**: New "Hotkey keys" setting to pick which keys open the list. Letters, digits and `` ` `` work. The default is still Q and `` ` ``.
+- **Switch on Release**: New "Switch on release" setting. When it's on, letting go of the modifier switches to the selected tab, like Alt+Tab. It's off by default, because typing to filter doesn't work with it on ([windhawk-mods#8439](https://github.com/ramensoftware/windhawk-mods/issues/8439)).
+
+### Fixed
+- **Browser Menu Highlight**: Releasing Alt after opening the list no longer highlights the browser's menu button.
+
+## [1.4.0] - 2026-12-06
 
 ### Added
 - **Font Settings**: The list's font can be changed in the mod settings, and tab titles are now regular weight by default. Turn on "Bold tab titles" for the old semibold look ([windhawk-mods#8382](https://github.com/ramensoftware/windhawk-mods/issues/8382)).

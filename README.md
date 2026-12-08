@@ -56,7 +56,8 @@ Power users and developers frequently keep dozens of tabs open across research, 
 
 ## ✨ Features
 
-- **⚡ Instant Keyboard Activation**: Summon the switcher with **`Alt + Q`** or **`Alt + ` `** (the key above Tab on US layouts). The hotkeys are only taken over while a supported browser is focused, so other apps keep them.
+- **⚡ Instant Keyboard Activation**: Summon the switcher with **`Alt + Q`** or **`Alt + ` `** (the key above Tab on US layouts). The modifier (Alt or Ctrl) and the keys can be changed in the mod settings. The hotkeys are only taken over while a supported browser is focused, so other apps keep them.
+- **↩️ Switch on Release (optional)**: Turn on "Switch on release" and letting go of the modifier switches to the selected tab, the way Alt+Tab works. It's off by default, since typing to filter needs the modifier released.
 - **🔍 Real-Time Filter**: Start typing to narrow down dozens of open tabs. Several words match tabs that contain all of them, in any order.
 - **🏷️ Site Labels & Grouping**: Shows the site name from the end of each tab title (`GitHub`, `Stack Overflow`, `YouTube`) and can list the tabs of each site together. Browsers don't expose tab addresses to other apps, so the label comes from the title.
 - **🖼️ Tab Icons**: Each row shows the tab's favicon, copied from the browser's own tab strip when the list opens. Nothing is downloaded. Tabs scrolled out of the tab strip and tabs of a minimized window are listed without one.
@@ -215,8 +216,9 @@ AltTabs is built for zero perceptible latency:
 - [x] **v1.1.1**: Dual universal hotkeys (`Alt + Q` and `Alt + ` `), COM apartment fixes, and guaranteed fallback display.
 - [x] **v1.2.0**: Native tab strip only, separate hook thread, site grouping, scrolling, DPI scaling, and browser-only hotkeys.
 - [x] **v1.3.0**: Favicons in the list, and the browser's memory-usage text removed from tab titles.
-- [ ] **v1.4.0**: Font settings (font name, bold titles) and a user-configurable hotkey selector in Windhawk mod settings UI.
-- [ ] **v1.5.0**: Multi-window tab switching (switch across all open browser windows simultaneously).
+- [x] **v1.4.0**: Font settings (font name, bold titles).
+- [x] **v1.5.0**: Hotkey settings (Alt or Ctrl, any letter, digit or `` ` ``), optional switch on release, and no more stray menu highlight when Alt is released.
+- [ ] **Next**: Multi-window tab switching (switch across all open browser windows simultaneously).
 
 ---
 
@@ -252,7 +254,7 @@ Windows 11's Alt-Tab switcher is controlled by <code>XamlExplorerHost.exe</code>
 
 <details>
 <summary><b>Can I change the keyboard shortcut?</b></summary>
-Yes. In <code>alttabs.wh.cpp</code>, locate <code>IsHotkey</code> and adjust the virtual key code (e.g., replace <code>'Q'</code> with your preferred key). A GUI setting for hotkey configuration is planned in an upcoming release.
+Yes, since v1.5.0. In Windhawk open AltTabs &rarr; <b>Settings</b>. <b>Hotkey modifier</b> picks Alt or Ctrl, and <b>Hotkey keys</b> lists the keys that open the switcher (letters, digits and <code>`</code>; the default is <code>Q`</code>). Turn on <b>Switch on release</b> if you want letting go of the modifier to switch tabs, like Alt+Tab.
 </details>
 
 <details>
